@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noah": {
+      "type": "http",
+      "url": "https://brightpathlifeinsurance.com/noah/mcp"
+    }
+  }
+}

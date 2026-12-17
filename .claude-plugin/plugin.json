@@ -1,0 +1,15 @@
+{
+  "name": "brightpath-noah",
+  "version": "0.3.6",
+  "description": "NOAH — Navigating Options for Annuities & Heritage, Brightpath's AI Life & Retirement Guide. Neutral education on term life, whole life, IUL, MYGAs, FIAs, SPIAs and legacy concepts. No personalized advice, recommendations, binding quotes or collection of personal/medical/account information in chat. US citizens residing and physically in the United States only; licensed Brightpath staff handle individual cases.",
+  "author": {
+    "name": "MKG Enterprises Corp.",
+    "email": "mkgtax@gmail.com"
+  },
+  "homepage": "https://brightpathlifeinsurance.com",
+  "repository": "https://github.com/mkgenterprisescorp/brightpath-noah-plugin",
+  "icon": "./assets/bpl-logo.jpg",
+  "privacyPolicyUrl": "https://brightpathlifeinsurance.com/privacy",
+  "displayName": "Brightpath NOAH",
+  "license": "LicenseRef-Brightpath-Proprietary"
+}
